@@ -1,0 +1,1 @@
+SELECT * FROM `general-project-414402.sales.export_test` LIMIT 1000
